@@ -1,0 +1,48 @@
+<svg width="1100" height="260" viewBox="0 0 1100 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="260" rx="18" fill="#151420"/>
+  <rect x="18" y="18" width="1064" height="224" rx="16" fill="url(#panel)" stroke="#39364A"/>
+  <text x="42" y="64" fill="#F6F1E7" font-family="Segoe UI, sans-serif" font-size="31" font-weight="700">Codex Usage</text>
+  <rect x="254" y="34" width="126" height="42" rx="19" fill="#F1C15C"/>
+  <text x="282" y="62" fill="#151420" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Connected</text>
+  <text x="402" y="59" fill="#AAA6BD" font-family="Segoe UI, sans-serif" font-size="18">gpt-5.5 | Pro | now</text>
+  <rect x="662" y="31" width="76" height="48" rx="10" fill="#2C2A3D" stroke="#46435A"/>
+  <text x="685" y="62" fill="#F2F2FA" font-family="Segoe UI, sans-serif" font-size="17">Diag</text>
+  <rect x="752" y="31" width="100" height="48" rx="10" fill="#2C2A3D" stroke="#46435A"/>
+  <text x="774" y="62" fill="#F2F2FA" font-family="Segoe UI, sans-serif" font-size="17">Refresh</text>
+  <rect x="866" y="31" width="108" height="48" rx="10" fill="#2C2A3D" stroke="#46435A"/>
+  <text x="891" y="62" fill="#F2F2FA" font-family="Segoe UI, sans-serif" font-size="17">Compact</text>
+  <rect x="990" y="31" width="50" height="48" rx="10" fill="#2C2A3D" stroke="#46435A"/>
+  <text x="1009" y="62" fill="#F2F2FA" font-family="Segoe UI, sans-serif" font-size="17">X</text>
+
+  <text x="319" y="113" fill="#747087" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">SESSION USED</text>
+  <text x="783" y="113" fill="#747087" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">RESETS IN</text>
+  <text x="925" y="113" fill="#747087" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">RESETS AT</text>
+
+  <text x="48" y="153" fill="#D8D5E5" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700">CURRENT SESSION</text>
+  <text x="48" y="176" fill="#706C83" font-family="Segoe UI, sans-serif" font-size="15">5h window</text>
+  <rect x="319" y="142" width="250" height="14" rx="7" fill="#3A374A"/>
+  <rect x="319" y="142" width="62" height="14" rx="7" fill="#F0A53B"/>
+  <text x="598" y="157" fill="#F6F2E9" font-family="Segoe UI, sans-serif" font-size="27" font-weight="700">29%</text>
+  <circle cx="711" cy="149" r="19" stroke="#413B52" stroke-width="8"/>
+  <path d="M711 130a19 19 0 0 1 18 25" stroke="#F0A53B" stroke-width="8" stroke-linecap="round"/>
+  <text x="783" y="157" fill="#D3CFDF" font-family="Segoe UI, sans-serif" font-size="19">3m</text>
+  <text x="925" y="157" fill="#D3CFDF" font-family="Segoe UI, sans-serif" font-size="19">6:41 PM</text>
+
+  <text x="48" y="207" fill="#D8D5E5" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700">WEEKLY LIMIT</text>
+  <text x="48" y="230" fill="#706C83" font-family="Segoe UI, sans-serif" font-size="15">7d window</text>
+  <rect x="319" y="196" width="250" height="14" rx="7" fill="#3A374A"/>
+  <rect x="319" y="196" width="140" height="14" rx="7" fill="#5D8DFF"/>
+  <text x="598" y="211" fill="#F6F2E9" font-family="Segoe UI, sans-serif" font-size="27" font-weight="700">56%</text>
+  <circle cx="711" cy="203" r="19" stroke="#413B52" stroke-width="8"/>
+  <path d="M711 184a19 19 0 0 1 4 37" stroke="#5D8DFF" stroke-width="8" stroke-linecap="round"/>
+  <text x="783" y="211" fill="#D3CFDF" font-family="Segoe UI, sans-serif" font-size="19">2d 2h</text>
+  <text x="925" y="211" fill="#D3CFDF" font-family="Segoe UI, sans-serif" font-size="19">Apr 28</text>
+
+  <defs>
+    <linearGradient id="panel" x1="18" y1="18" x2="1082" y2="242" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D1B2A"/>
+      <stop offset="0.58" stop-color="#252338"/>
+      <stop offset="1" stop-color="#201E2E"/>
+    </linearGradient>
+  </defs>
+</svg>

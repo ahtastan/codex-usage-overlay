@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a problem with Codex Usage
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Codex Usage. Please redact local account IDs, tokens, prompts, and project names.
+  - type: input
+    id: version
+    attributes:
+      label: App version or commit
+      placeholder: "0.1.0 or commit SHA"
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the visible behavior and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Paste redacted diagnostics output if relevant.
+  - type: textarea
+    id: source-shape
+    attributes:
+      label: Redacted source shape
+      description: If this is a parsing issue, paste a synthetic or redacted JSON snippet that preserves the field names.
