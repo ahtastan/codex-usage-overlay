@@ -1,8 +1,22 @@
 # Codex Usage
 
+[![CI](https://github.com/ahtastan/codex-usage-overlay/actions/workflows/ci.yml/badge.svg)](https://github.com/ahtastan/codex-usage-overlay/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-f2c15c.svg)](LICENSE)
+[![Windows](https://img.shields.io/badge/platform-Windows-5d8dff.svg)](#install-and-run)
+
 ![Codex Usage preview](docs/assets/codex-usage-preview.svg)
 
 Small always-on-top Windows overlay for Codex usage limits. It is built for people who keep Codex open all day and want the current session and weekly limit visible without opening another dashboard.
+
+## Highlights
+
+- Tiny frameless utility window that stays above your work.
+- Current-session and weekly Codex usage bars when real local percentages are available.
+- Reset countdowns and reset-at timestamps at a glance.
+- Local-only parsing from Codex CLI/session/auth/config sources.
+- Defensive truth labels: no fake quota percentages when data is only metadata.
+- Diagnostics view for source, parse, refresh, and error visibility.
+- PowerShell launcher and Windows shortcut installer.
 
 ## Why This Exists
 
@@ -16,6 +30,10 @@ Codex can expose useful local rate-limit snapshots in its session logs. Codex Us
 - active model and plan
 
 No unsupported remote API calls are made. If a real percentage is unavailable, the app degrades to metadata instead of inventing a number.
+
+## Screenshot
+
+The preview above is representative. Your exact model, plan, percentages, and reset times depend on the local Codex data available on your machine.
 
 ## Install And Run
 
@@ -32,6 +50,12 @@ Run from PowerShell:
 ```
 
 The launcher creates a local `.venv` if needed and installs dependencies from `requirements.txt`.
+
+If PowerShell blocks scripts on your machine, run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\run_overlay.ps1
+```
 
 ## Windows Shortcut
 
@@ -100,6 +124,20 @@ Codex Usage only reads local files under your user profile. It does not upload u
 - Codex session-log parsing depends on `token_count.rate_limits` entries remaining available in local JSONL logs.
 - If Codex changes its local log shape, the overlay should show metadata or an unavailable state instead of a fake percentage.
 - The app is currently Windows-first because it uses PySide6 desktop window behavior and PowerShell launch helpers.
+
+## Share
+
+Repository:
+
+```text
+https://github.com/ahtastan/codex-usage-overlay
+```
+
+Short launch copy:
+
+```text
+Codex Usage is a tiny always-on-top Windows overlay for local Codex usage limits. It shows current-session and weekly usage bars, reset timing, and source-aware diagnostics without calling unsupported remote APIs.
+```
 
 ## License
 

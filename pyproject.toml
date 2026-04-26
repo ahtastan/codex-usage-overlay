@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [
-    { name = "Codex Usage contributors" }
+    { name = "ahtastan" }
 ]
 keywords = ["codex", "usage", "overlay", "pyside6", "windows"]
 classifiers = [
@@ -27,6 +27,11 @@ classifiers = [
 dependencies = [
     "PySide6>=6.8"
 ]
+
+[project.urls]
+Homepage = "https://github.com/ahtastan/codex-usage-overlay"
+Repository = "https://github.com/ahtastan/codex-usage-overlay"
+Issues = "https://github.com/ahtastan/codex-usage-overlay/issues"
 
 [project.scripts]
 codex-usage = "usage_overlay.app:main"

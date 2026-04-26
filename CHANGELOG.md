@@ -10,3 +10,4 @@
 - Added PowerShell launcher with automatic local virtual environment setup.
 - Added Windows shortcut installer.
 - Added tests, smoke test support, CI, and public repo documentation.
+- Added GitHub launch metadata, badges, and sharing copy.
